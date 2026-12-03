@@ -11,7 +11,7 @@ locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 title                    : "Junteng Liu"
 title_separator          : "-"
-name                     : &name "Junteng Liu"
+name                     : "Junteng Liu"
 description              : "Personal academic homepage of Junteng Liu"
 url                      : "https://cricketgraph.github.io"
 baseurl                  : "/LJT-Homepage"
@@ -23,7 +23,7 @@ repository               : "CricketGraph/LJT-Homepage"
 author:
   # Biographic information
   avatar           :
-  name             : *name
+  name             : "Junteng Liu"
   pronouns         :
   bio              : "First-year PhD candidate at the HKUST NLP Group."
   location         :
@@ -137,7 +137,7 @@ yandex_site_verification :
 
 # Social Sharing
 twitter:
-  username               : &twitter "junteng88716710"
+  username               : "junteng88716710"
 facebook:
   username               :
   app_id                 :
